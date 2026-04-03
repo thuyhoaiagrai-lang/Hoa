@@ -1,0 +1,8 @@
+{
+  "name": "MusicEdu - Học Âm Nhạc Tiểu Học",
+  "description": "Nền tảng học âm nhạc trực tuyến dành cho học sinh tiểu học, hỗ trợ thực hành nhạc cụ, nộp bài tập video và tương tác với giáo viên qua AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
